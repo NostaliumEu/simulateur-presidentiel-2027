@@ -16,9 +16,11 @@ Pas avant que le prototype soit calibré et relu. À ce moment-là :
 - Le nom de domaine prévu, et si Nginx ou Caddy est déjà installé.
 - Le site est 100 % statique : il suffit de copier les fichiers et de servir le dossier en HTTPS. Aucune base de données, aucun cookie, aucun outil de statistiques.
 
-## Dépôt GitHub public — en même temps que le VPS
-- Le nom du compte ou de l'organisation, et le nom du dépôt.
-- Une fois créé, je branche le bouton « Signaler une erreur » de chaque mesure sur les tickets GitHub (constante `REPO_ISSUES` dans `js/ui.js`).
+## Dépôt GitHub public — fait (1/12/2026)
+https://github.com/NostaliumEu/simulateur-presidentiel-2027 ; le bouton « Signaler une erreur » ouvre un ticket sur ce dépôt.
+
+## VPS — infos reçues
+Même serveur que NostaQuiz ; plan de mise en ligne dans `VPS.md` (fichier local, hors du dépôt). Mise en ligne repoussée après le design, le calibrage et la relecture.
 
 ## Avant toute diffusion publique (pas technique, mais indispensable)
 - Faire relire les paramètres par deux économistes de sensibilités opposées.
