@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Élysée 2027 — Simulateur présidentiel</title>
+  <meta name="description" content="Gouvernez la France de 2027 à 2032 avec des mesures tirées des programmes réels, présentées sans étiquette. Toutes les données sont sourcées.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="tricolore" aria-hidden="true"><span></span><span></span><span></span></div>
+  <header class="entete">
+    <div class="marque">Présidence de la République <small>— simulation</small></div>
+    <nav>
+      <button class="lien" data-action="aide">Comment ça marche</button>
+    </nav>
+  </header>
+  <main id="app" aria-live="polite"></main>
+  <div id="modale" class="modale" hidden></div>
+  <footer class="pied">
+    Cette simulation ne prédit pas l'avenir. Elle a été construite par Claude (IA d'Anthropic) avec une consigne explicite de neutralité.
+    Aucune donnée n'est collectée.
+  </footer>
+
+  <script src="js/data/sources.js"></script>
+  <script src="js/data/etat_initial.js"></script>
+  <script src="js/data/candidats.js"></script>
+  <script src="js/data/mesures.js"></script>
+  <script src="js/data/crises.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>
